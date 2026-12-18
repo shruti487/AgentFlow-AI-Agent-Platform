@@ -138,10 +138,7 @@ pnpm start
 
 - Original template: [agentailor/fullstack-langgraph-nextjs-agent](https://github.com/agentailor/fullstack-langgraph-nextjs-agent)
 - [LangGraph.js](https://langchain-ai.github.io/langgraphjs/) and [Model Context Protocol](https://modelcontextprotocol.io/)
-
-## License
-
-MIT. See [LICENSE](LICENSE). The original copyright notice is retained as the license requires.
+  
 
 ## Author
 
